@@ -81,19 +81,7 @@ My career goal is to become a Cybersecurity Professional and contribute to secur
 
 🏥 Dermatology Clinic Appointment Scheduler## 📚 Currently Learning
 
-- Cybersecurity Fundamentals
 
-- Information Security
-
-- Network Security
-
-- Linux
-
-- Ethical Hacking Fundamentals
-
-- Artificial Intelligence
-
-- Git & GitHub
   ## 🤝 Open To
 
 - Cybersecurity Internships
