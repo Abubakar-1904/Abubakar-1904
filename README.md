@@ -107,7 +107,7 @@ My career goal is to become a Cybersecurity Professional and contribute to secur
 - Software Engineering Internships
   ## 📫 Connect with Me
 
- linkedin.com/in/muhammad-abubakar-910158421
+ linkedin: linkedin.com/in/muhammad-abubakar-910158421
 
 GitHub https://github.com/Abubakar-1904/Abubakar-1904
 
